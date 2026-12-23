@@ -1,1 +1,0 @@
-"use strict";(Array.isArray(self.webpackChunkhyplate_codebook)?self.webpackChunkhyplate_codebook:self.webpackChunkhyplate_codebook=[]).push([[17396],{38907(e){e.exports=JSON.parse('{"name":"hyplate-source-pages","id":"default"}')}}]);
